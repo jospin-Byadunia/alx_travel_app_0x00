@@ -37,8 +37,8 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'travel',
     'rest_framework',
+    'Listings',
 ]
 
 REST_FRAMEWORK = {
